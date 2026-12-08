@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mở rộng · Chương 4 · Báo cáo, Phân tích Dữ liệu &amp; Tạo file Excel — Lớp học AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Nunito:wght@700;800;900;1000&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/slide-deck.css">
+</head>
+<body data-course-lesson="ext-4" data-lesson-series="extended">
+  <header class="topbar">
+    <a class="topbar-logo" href="../index.html" aria-label="Về trang chủ Lớp học AI"><span class="logo-mark" aria-hidden="true"><span class="book-icon"></span></span>Lớp học AI</a>
+    <div class="topbar-center">Mở rộng · Chương 4 · Báo cáo, Phân tích Dữ liệu &amp; Tạo file Excel</div>
+    <a class="topbar-back" href="../index.html#mo-rong">← Mở rộng</a>
+  </header>
+
+  <main class="deck" id="deck" aria-label="Mở rộng Chương 4">
+    <!-- SLIDE 1: COVER -->
+    <section class="slide slide-cover" data-slide="1" aria-label="Ứng dụng AI trong báo cáo, phân tích dữ liệu và tạo file Excel">
+      <div class="slide-inner cover-inner">
+        <div class="cover-left">
+          <div class="cover-kicker">
+            <span class="pill pill-green">Mở rộng · Chương 4</span>
+            <span class="cover-kicker-label">Tổng hợp trọng tâm Bài 16 – Bài 18</span>
+          </div>
+          <h1 class="cover-title">Phân tích dữ liệu,<br><em>Báo cáo &amp; File Excel</em></h1>
+          <p class="cover-desc">Tóm gọn toàn bộ Chương 4 thành 2 luồng làm việc thực chiến: dùng <strong>Gemini Canvas</strong> để phân tích dữ liệu &amp; xuất báo cáo HTML trực quan, và dùng <strong>ChatGPT</strong> để tạo file Excel đa Sheet có công thức thật.</p>
+          <div class="cover-facts">
+            <div class="fact-chip chip-blue"><span>2</span> Công cụ chủ lực</div>
+            <div class="fact-chip chip-pink"><span>4</span> Quy tắc sạch số</div>
+            <div class="fact-chip chip-lavender"><span>2</span> Bài tập chuẩn</div>
+          </div>
+        </div>
+        <div class="toc-card">
+          <div class="toc-card-head">
+            <span class="toc-icon icon-blue" aria-hidden="true"><span class="book-icon"></span></span>
+            <div><strong>Nội dung trọng tâm</strong><p>5 slide</p></div>
+          </div>
+          <ul class="toc-list" role="list">
+            <li><button class="toc-link" type="button" data-go-to="2" data-content-art="brief"><span class="toc-num" aria-hidden="true">01</span>Chọn đúng công cụ &amp; 4 quy tắc sạch số</button></li>
+            <li><button class="toc-link" type="button" data-go-to="3" data-content-art="report"><span class="toc-num" aria-hidden="true">02</span>Chuẩn đầu ra: Báo cáo HTML &amp; Excel 6 Sheet</button></li>
+            <li><button class="toc-link" type="button" data-go-to="4" data-content-art="format"><span class="toc-num" aria-hidden="true">03</span>2 câu lệnh khung thay cho 3 bài dài</button></li>
+            <li><button class="toc-link" type="button" data-go-to="5" data-content-art="practice"><span class="toc-num" aria-hidden="true">04</span>Thực hành 2 bài tập (Đủ đầu vào &amp; đầu ra)</button></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: CHỌN ĐÚNG CÔNG CỤ & 4 QUY TẮC SỐNG CÒN -->
+    <section class="slide slide-concept" data-slide="2" aria-label="Phân biệt công cụ và bốn quy tắc chống sai số">
+      <div class="slide-inner">
+        <div class="slide-label label-blue">Phần 1 · Trọng tâm giảng dạy</div>
+        <h2 class="slide-title" id="slide-title-2">Đúng công cụ cho đúng việc &amp; 4 quy tắc chống sai số</h2>
+        <p class="slide-desc">Giáo trình chia thành 3 bài rời (Bài 16–18), nhưng đi làm bạn chỉ cần nhớ đúng <strong>2 công cụ</strong> và <strong>4 nguyên tắc kiểm soát số liệu</strong> dưới đây.</p>
+
+        <div class="lesson-examples c4-tool-pair">
+          <article class="vs-card">
+            <div class="vs-card-head"><strong>📊 Gemini (Canvas) · Phân tích &amp; Báo cáo HTML</strong></div>
+            <ul class="vs-points">
+              <li><span><strong>Khi nào dùng:</strong> Có sẵn bảng số liệu (<code>.xlsx</code> / <code>.csv</code>), cần đọc nhanh, tìm điểm bất thường và trình bày thành báo cáo có biểu đồ gửi sếp.</span></li>
+              <li><span><strong>Đầu ra thế mạnh:</strong> Trang báo cáo HTML tương tác xem ngay trên trình duyệt, chia rõ KPI – Biểu đồ – Cảnh báo – Đề xuất.</span></li>
+            </ul>
+          </article>
+          <article class="vs-card">
+            <div class="vs-card-head"><strong>📗 ChatGPT · Khởi tạo File Excel (.xlsx) đa Sheet</strong></div>
+            <ul class="vs-points">
+              <li><span><strong>Khi nào dùng:</strong> Cần dựng mẫu sổ quản lý nhiều bảng liên kết (Kho, Thu – Chi, Công nợ) hoặc đổ dữ liệu thô thành file Excel hoàn chỉnh.</span></li>
+              <li><span><strong>Đầu ra thế mạnh:</strong> Xuất thẳng tệp <code>.xlsx</code> có sẵn font, kẻ khung, Filter, Freeze Panes và công thức <code>SUMIF</code>, <code>IFERROR</code>.</span></li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="feature-grid lesson-feature-grid">
+          <article class="feature-card fc-blue" data-content-art="format">
+            <h3>1. Đưa tệp sạch, tránh copy dính chữ</h3>
+            <p>Bảng từ 15 dòng trở lên hãy đính kèm thẳng tệp <code>.xlsx</code> hoặc <code>.csv</code>, không copy-paste từ Excel vì các cột dễ dính thành một khối chữ.</p>
+          </article>
+          <article class="feature-card fc-pink" data-content-art="context">
+            <h3>2. Cấm AI tự bịa cột bị thiếu</h3>
+            <p>Nếu bảng chỉ có Doanh thu mà chưa có Giá vốn, phải dặn rõ: <em>“Thiếu dữ liệu thì ghi Chưa có, tuyệt đối không tự giả định % chi phí.”</em></p>
+          </article>
+          <article class="feature-card fc-lavender" data-content-art="task">
+            <h3>3. Luôn yêu cầu mục “Soi bất thường”</h3>
+            <p>Dữ liệu thật hay có dòng trùng mã, số lượng âm hoặc khoản chi tăng vọt. Bắt AI lọc riêng mục cảnh báo thay vì chỉ cộng tổng.</p>
+          </article>
+          <article class="feature-card fc-green" data-content-art="report">
+            <h3>4. Hậu kiểm bằng Excel trước khi gửi</h3>
+            <p>Dù AI trình bày rất đẹp, luôn dùng hàm <code>SUM</code> / <code>SUMIF</code> kiểm tra lại tối thiểu 2–3 con số gốc và mở thử các trường hợp bằng <code>0</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: TRỰC QUAN HÓA CHUẨN ĐẦU RA (2 CHẾ ĐỘ XEM) -->
+    <section class="slide slide-concept" data-slide="3" aria-label="Nhận diện chuẩn đầu ra báo cáo HTML và file Excel">
+      <div class="slide-inner">
+        <div class="slide-label label-pink">Phần 2 · Chuẩn đầu ra cần đạt</div>
+        <h2 class="slide-title" id="slide-title-3">Nhận diện 1 báo cáo HTML chuẩn &amp; 1 file Excel chuẩn</h2>
+        <p class="slide-desc">Bấm chuyển giữa 2 mẫu bên dưới để thấy rõ cấu trúc thành phẩm sau khi giao việc cho Gemini Canvas và ChatGPT.</p>
+
+        <div class="c4-preview-wrap" data-c4-preview>
+          <div class="c4-switch-bar" role="tablist" aria-label="Chọn mẫu thành phẩm Chương 4">
+            <button type="button" class="c4-switch-btn active" data-c4-tab="html" role="tab" aria-selected="true">📊 Mẫu 1 · Báo cáo HTML (Gemini Canvas)</button>
+            <button type="button" class="c4-switch-btn" data-c4-tab="excel" role="tab" aria-selected="false">📗 Mẫu 2 · File Excel 6 Sheet (ChatGPT)</button>
+          </div>
+
+          <!-- PANEL 1: HTML CANVAS REPORT -->
+          <div data-c4-panel="html">
+            <div class="report-preview" aria-label="Mô phỏng báo cáo phân tích Thu Chi HTML trên Gemini Canvas">
+              <div class="report-preview-bar">
+                <span>📊 Báo cáo Thu – Chi &amp; Hiệu quả Q3/2026 (50 giao dịch thật)</span>
+                <span class="report-preview-tag">CANVAS HTML</span>
+              </div>
+              <div class="report-preview-body">
+                <div class="kpi-strip">
+                  <div class="kpi-tile kpi-blue"><small>Tổng Thu (18 khoản)</small><strong>697.000.000 đ</strong></div>
+                  <div class="kpi-tile"><small>Tổng Chi (32 khoản)</small><strong>526.900.000 đ</strong></div>
+                  <div class="kpi-tile kpi-good"><small>Lợi nhuận ròng</small><strong>+170.100.000 đ</strong></div>
+                  <div class="kpi-tile kpi-warn"><small>Biên LN / Cảnh báo</small><strong>24,4% · 2 lỗi</strong></div>
+                </div>
+                <div class="report-split">
+                  <div class="report-panel">
+                    <h3>Cơ cấu Top 3 khoản chi lớn nhất</h3>
+                    <div class="bar-row">
+                      <div class="bar-row-head"><span>1. Lương giảng viên &amp; nhân sự (210,8 tr)</span><span>40,0%</span></div>
+                      <div class="bar-track"><div class="bar-fill" style="width: 40%;"></div></div>
+                    </div>
+                    <div class="bar-row">
+                      <div class="bar-row-head"><span>2. Thuê mặt bằng cơ sở 1 &amp; 2 (96,0 tr)</span><span>18,2%</span></div>
+                      <div class="bar-track"><div class="bar-fill fill-green" style="width: 18.2%;"></div></div>
+                    </div>
+                    <div class="bar-row">
+                      <div class="bar-row-head"><span>3. Quảng cáo Ads (89,7 tr · vọt T9)</span><span>17,0%</span></div>
+                      <div class="bar-track"><div class="bar-fill fill-pink" style="width: 17%;"></div></div>
+                    </div>
+                  </div>
+                  <div class="report-panel">
+                    <h3>Điểm kiểm soát bắt buộc phải có</h3>
+                    <div class="alert-note"><strong>Bất thường phát hiện từ bảng:</strong> 2 lệnh chuyển khoản phần mềm trùng nhau ngày <code>12/08</code> (<code>5.200.000 đ</code> × 2) và chi Ads tháng 9 tăng vọt lên <code>58.500.000 đ</code> (gấp hơn 3,5 lần bình quân T7–T8).</div>
+                    <div class="alert-note note-ok"><strong>4 khối chuẩn của Báo cáo HTML:</strong> (1) Chỉ số điều hành → (2) Biểu đồ tỷ trọng → (3) Cảnh báo bất thường → (4) 3 hành động xử lý gắn với số liệu.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PANEL 2: MULTI-SHEET EXCEL -->
+          <div data-c4-panel="excel" hidden>
+            <div class="excel-sim" aria-label="Mô phỏng file Excel quản lý kho 6 sheet">
+              <div class="excel-topbar"><span>📗 Quan_Ly_Kho_6_Sheet.xlsx</span><span>Công thức liên kết giữa các Sheet + Chống lỗi #DIV/0!</span></div>
+              <div class="excel-formula-bar">
+                <span class="excel-name-box">G4</span>
+                <span class="excel-fx">fx</span>
+                <span class="excel-fx-input">=IFERROR((SUMIF(TON_DAU_KY!$B$4:$B$13,B4,TON_DAU_KY!$G$4:$G$13)+SUMIF(NHAP_KHO!$D$2:$D$16,B4,NHAP_KHO!$I$2:$I$16))/(D4+E4), 0)</span>
+              </div>
+              <div class="excel-grid-wrap">
+                <table class="excel-grid">
+                  <thead>
+                    <tr>
+                      <th class="excel-row-hdr"></th>
+                      <th class="excel-col-hdr">B</th>
+                      <th class="excel-col-hdr">C</th>
+                      <th class="excel-col-hdr">D</th>
+                      <th class="excel-col-hdr">E</th>
+                      <th class="excel-col-hdr">F</th>
+                      <th class="excel-col-hdr excel-col-active">G</th>
+                      <th class="excel-col-hdr">H</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr class="excel-hdr-row">
+                      <td class="excel-row-hdr">3</td>
+                      <td>Mã hàng</td>
+                      <td class="excel-cell-left">Tên hàng</td>
+                      <td>Tồn đầu</td>
+                      <td>Nhập kỳ</td>
+                      <td>Xuất kỳ</td>
+                      <td>Đơn giá BQ</td>
+                      <td>Tồn cuối (=D+E-F)</td>
+                    </tr>
+                    <tr>
+                      <td class="excel-row-hdr">4</td>
+                      <td>VT01</td>
+                      <td class="excel-cell-left">Giấy in A4 Double A</td>
+                      <td class="excel-cell-range">120</td>
+                      <td class="excel-cell-range">40</td>
+                      <td class="excel-cell-range">18</td>
+                      <td class="excel-cell-active">72.450</td>
+                      <td>142</td>
+                    </tr>
+                    <tr>
+                      <td class="excel-row-hdr">5</td>
+                      <td>VT05</td>
+                      <td class="excel-cell-left">Chuột Logitech M331</td>
+                      <td>25</td>
+                      <td>80</td>
+                      <td>20</td>
+                      <td>209.200</td>
+                      <td>85</td>
+                    </tr>
+                    <tr>
+                      <td class="excel-row-hdr">6</td>
+                      <td>VT10</td>
+                      <td class="excel-cell-left">Tai nghe Sony (mã mới, chưa phát sinh)</td>
+                      <td>0</td>
+                      <td>0</td>
+                      <td>0</td>
+                      <td class="excel-cell-active">0 (nhờ IFERROR)</td>
+                      <td>0</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="excel-sheet-tabs">
+                <span class="excel-sheet-dim">TON_DAU_KY</span>
+                <span class="excel-sheet-dim">NHAP_KHO</span>
+                <span class="excel-sheet-dim">XUAT_KHO</span>
+                <span class="excel-sheet-dim">GIA_XUAT_KHO</span>
+                <span class="excel-sheet-dim">SO_CHI_TIET</span>
+                <span class="excel-sheet-tab">TONG_HOP_NXT</span>
+              </div>
+            </div>
+            <div class="c4-excel-checks">
+              <div class="alert-note note-ok"><strong>3 điểm phải kiểm tra khi ChatGPT trả file <code>.xlsx</code>:</strong> (1) Tên Sheet không dấu để tránh lỗi <code>#REF!</code>; (2) Vùng <code>SUMIF</code> cố định dấu <code>$</code>; (3) Công thức chia có bọc <code>IFERROR(..., 0)</code> để mã mới như <code>VT10</code> không nổ lỗi <code>#DIV/0!</code>.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: 2 CÂU LỆNH KHUNG -->
+    <section class="slide slide-concept" data-slide="4" aria-label="Hai câu lệnh khung trọng tâm Chương 4">
+      <div class="slide-inner">
+        <div class="slide-label label-lavender">Phần 3 · Câu lệnh khung dùng ngay</div>
+        <h2 class="slide-title" id="slide-title-4">Hai câu lệnh khung thay cho 3 bài dài trong giáo trình</h2>
+        <p class="slide-desc">Thay vì nhớ nhiều câu lệnh dài dòng ở Bài 16–18, chỉ cần nắm chắc 2 khung cấu trúc này rồi thay thông tin của bạn vào phần trong ngoặc vuông.</p>
+        <div class="practice-prompts">
+          <article class="prompt-card">
+            <div class="prompt-box-inner">
+              <div class="prompt-box-head">
+                <span>Khung 1 · Phân tích &amp; Báo cáo HTML (Gemini Canvas)</span>
+                <div class="prompt-head-actions">
+                  <button class="copy-btn" type="button" data-copy="p-ext-c4-f1">Sao chép</button>
+                </div>
+              </div>
+              <p class="prompt-text" id="p-ext-c4-f1">Đóng vai Data Analyst. Đọc toàn bộ tệp Excel đính kèm và dùng chế độ Canvas xuất Báo cáo [tên báo cáo] dạng HTML có biểu đồ trực quan gồm 4 phần: (1) Chỉ số điều hành tổng quan [liệt kê các cột cần tính; thiếu cột nào ghi rõ "Chưa có dữ liệu", không tự giả định]; (2) Phân tích tỷ trọng Top [3] nhóm dẫn đầu theo tháng/hạng mục; (3) Soi toàn bộ bất thường (dòng trùng, số âm, khoản tăng đột biến); (4) Đề xuất 3 hành động xử lý gắn trực tiếp với số liệu vừa phân tích.</p>
+              <p class="copy-status" role="status"></p>
+            </div>
+          </article>
+
+          <article class="prompt-card">
+            <div class="prompt-box-inner">
+              <div class="prompt-box-head">
+                <span>Khung 2 · Tạo &amp; Hoàn thiện File Excel đa Sheet (ChatGPT)</span>
+                <div class="prompt-head-actions">
+                  <button class="copy-btn" type="button" data-copy="p-ext-c4-f2">Sao chép</button>
+                </div>
+              </div>
+              <p class="prompt-text" id="p-ext-c4-f2">Từ yêu cầu/tệp đầu vào đính kèm, tạo tệp Excel (.xlsx) hoàn chỉnh gồm các Sheet đặt tên không dấu: [liệt kê tên Sheet]. Yêu cầu kỹ thuật: (1) Cài công thức liên kết tự động bằng SUMIF/SUMIFS cố định vùng bằng dấu $; (2) Bọc IFERROR(..., 0) cho mọi phép chia để tránh lỗi #DIV/0! khi chưa có phát sinh; (3) Định dạng văn phòng (Times New Roman cỡ 13, tiêu đề nền xanh nhạt in đậm, kẻ khung, Filter, Freeze Panes, số #,##0, tự căn độ rộng cột). Xuất link tải file .xlsx.</p>
+              <p class="copy-status" role="status"></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: THỰC HÀNH 2 BÀI TẬP CHUYÊN NGHIỆP (ĐỦ ĐẦU VÀO & ĐẦU RA) -->
+    <section class="slide slide-conclusion" data-slide="5" aria-label="Bài tập thực hành Chương 4">
+      <div class="slide-inner conclusion-inner">
+        <div class="slide-label label-green">Phần 4 · Thực hành tổng hợp</div>
+        <h2 class="slide-title" id="slide-title-5">Hai bài tập chuẩn đầu vào – rõ yêu cầu đầu ra</h2>
+        <p class="slide-desc">Mỗi bài cung cấp đầy đủ <strong>tệp dữ liệu đầu vào (.xlsx)</strong>, <strong>yêu cầu đầu ra cụ thể</strong> và <strong>mốc tự kiểm tra đúng/sai</strong> để giảng viên và học viên đối chiếu ngay trên lớp.</p>
+
+        <div class="practice-box">
+          <div class="practice-box-head">
+            <h3>Bài tập thực hành cuối Chương 4</h3>
+            <button class="master-unlock-btn" id="btn-master-unlock" type="button" aria-haspopup="dialog" aria-controls="lock-modal">
+              <span class="lock-icon" aria-hidden="true">🔒</span>
+              <span class="unlock-btn-text">Mở khóa toàn bộ</span>
+            </button>
+          </div>
+
+          <div class="practice-prompts">
+            <!-- BÀI TẬP 1 -->
+            <article class="prompt-card" data-prompt-card aria-labelledby="mr-c4-bt01-title">
+              <div class="prompt-scenario">
+                <h4 id="mr-c4-bt01-title">
+                  <img src="../assets/images/avatar-boss.svg" alt="" class="prompt-top-logo" aria-hidden="true">
+                  MR-C4-BT01 · Phân tích Sổ Thu – Chi &amp; Xuất Báo cáo HTML (Gemini Canvas)
+                </h4>
+                <p><strong>Bối cảnh.</strong> Cuối Quý 3/2026, Ban Giám đốc cần báo cáo tổng kết dòng tiền của trung tâm từ sổ ghi chép Thu – Chi thực tế để ra quyết định ngân sách Quý 4.</p>
+
+                <div class="ex-spec-box ex-input">
+                  <span class="ex-spec-tag">📥 ĐẦU VÀO CUNG CẤP</span>
+                  <ul>
+                    <li><strong>Tệp Excel:</strong> Sheet <code>SoThuChi_Q3</code> gồm <strong>50 giao dịch thật</strong> (18 khoản Thu, 32 khoản Chi từ <code>07/2026</code> đến <code>09/2026</code>).</li>
+                    <li><strong>8 cột dữ liệu:</strong> <code>Mã GD | Ngày | Tháng | Loại GD | Hạng mục | Bộ phận | Số tiền (VNĐ) | Ghi chú</code>.</li>
+                    <li><strong>Điểm gài sẵn trong bảng:</strong> 2 lệnh chuyển khoản trùng ngày <code>12/08</code> và chi phí Ads tăng vọt trong tháng <code>09/2026</code>.</li>
+                  </ul>
+                </div>
+
+                <div class="ex-spec-box ex-output">
+                  <span class="ex-spec-tag">📤 YÊU CẦU ĐẦU RA BẮT BUỘC</span>
+                  <ul>
+                    <li><strong>Sản phẩm nộp:</strong> 01 trang <strong>Báo cáo HTML</strong> tạo trên <strong>Gemini Canvas</strong> (có biểu đồ cột Thu – Chi theo 3 tháng và biểu đồ tỷ trọng chi phí).</li>
+                    <li><strong>Đủ 4 khối nội dung:</strong> (1) Tổng Thu, Tổng Chi, Lợi nhuận ròng, Biên LN (%); (2) Top 3 hạng mục chi lớn nhất kèm số tiền &amp; <code>%</code>; (3) Bóc tách đúng 2 khoản chi trùng ngày <code>12/08</code> và đợt chi Ads tăng vọt T9; (4) 3 đề xuất tối ưu chi phí cho Q4.</li>
+                    <li><strong>Tiêu chí tự kiểm tra (Pass):</strong> Dùng <code>SUMIF</code> trong Excel đối chiếu phải khớp 100%: Tổng Thu <code>697.000.000 đ</code> · Tổng Chi <code>526.900.000 đ</code> · Lợi nhuận <code>+170.100.000 đ</code> (<code>24,4%</code>).</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="prompt-dataset-box">
+                <div class="dataset-info">
+                  <span class="dataset-icon" aria-hidden="true">📊</span>
+                  <div>
+                    <span class="dataset-name">Đầu vào BT01 · Sổ Thu – Chi Q3/2026 (50 dòng)</span>
+                    <span class="dataset-desc">18 khoản Thu, 32 khoản Chi kèm giao dịch trùng &amp; Ads vọt T9.</span>
+                  </div>
+                </div>
+                <a href="../assets/data/mo-rong-chuong-4/data-mr-c4-bt01-thu-chi-van-hanh-50-khoan.xlsx" class="dataset-dl-btn" download aria-label="Tải tệp XLSX đầu vào cho MR-C4-BT01">
+                  <span>📥 Tải file đầu vào</span>
+                  <span class="dataset-format-tag">XLSX</span>
+                </a>
+              </div>
+
+              <button class="prompt-lock-trigger" type="button" aria-haspopup="dialog" aria-controls="lock-modal">
+                <span class="lock-shield-icon" aria-hidden="true">🔒</span>
+                <span class="lock-trigger-info"><strong>Mở gợi ý câu lệnh</strong><small>Dùng mã do giảng viên cung cấp.</small></span>
+              </button>
+              <div class="prompt-box-inner" hidden>
+                <div class="prompt-box-head">
+                  <span>Gợi ý câu lệnh (Gemini Canvas)</span>
+                  <div class="prompt-head-actions">
+                    <button class="relock-btn" type="button">Khóa lại</button><button class="copy-btn" type="button" data-copy="p-mr-c4-bt01">Sao chép</button>
+                  </div>
+                </div>
+                <p class="prompt-text" id="p-mr-c4-bt01">Đóng vai Data Analyst. Đọc tệp Excel Sổ Thu – Chi 50 dòng đính kèm và bật Canvas lập Báo cáo Tài chính Q3/2026 bằng HTML có biểu đồ cột Thu – Chi theo từng tháng (07, 08, 09) và biểu đồ tỷ trọng chi phí. Yêu cầu đủ 4 phần: (1) Chỉ số điều hành: Tổng Thu, Tổng Chi, Lợi nhuận ròng, Biên lợi nhuận (%) — tính đúng từ số liệu thật, không tự giả định; (2) Top 3 hạng mục chi lớn nhất kèm số tiền và % tổng chi; (3) Phát hiện bất thường: chỉ rõ các giao dịch chuyển khoản trùng trong cùng ngày và hạng mục tăng đột biến theo tháng; (4) 3 khuyến nghị tối ưu chi phí Q4 gắn trực tiếp với con số vừa soi.</p>
+                <p class="copy-status" role="status"></p>
+              </div>
+            </article>
+
+            <!-- BÀI TẬP 2 -->
+            <article class="prompt-card" data-prompt-card aria-labelledby="mr-c4-bt02-title">
+              <div class="prompt-scenario">
+                <h4 id="mr-c4-bt02-title">
+                  <img src="../assets/images/avatar-boss.svg" alt="" class="prompt-top-logo" aria-hidden="true">
+                  MR-C4-BT02 · Hoàn thiện Bộ Sổ Kho 6 Sheet có Công thức Tự động (ChatGPT)
+                </h4>
+                <p><strong>Bối cảnh.</strong> Phòng Vận hành đang có tệp dữ liệu thô gồm 3 bảng rời (Tồn đầu, Nhập kho, Xuất kho) và cần bạn dùng AI đóng gói thành bộ file Excel 6 Sheet có công thức tự động chạy ổn định.</p>
+
+                <div class="ex-spec-box ex-input">
+                  <span class="ex-spec-tag">📥 ĐẦU VÀO CUNG CẤP</span>
+                  <ul>
+                    <li><strong>Tệp Excel gồm 3 Sheet nguồn (35 dòng):</strong> <code>TON_DAU_KY</code> (10 mã <code>VT01</code>–<code>VT10</code>), <code>NHAP_KHO</code> (15 phiếu) và <code>XUAT_KHO</code> (10 phiếu).</li>
+                    <li><strong>Điểm test gài sẵn:</strong> Mã <code>VT10</code> (Tai nghe Sony) có <strong>0 tồn đầu, 0 nhập, 0 xuất</strong> để kiểm tra lỗi chia cho 0 (<code>#DIV/0!</code>) trong bảng giá xuất.</li>
+                  </ul>
+                </div>
+
+                <div class="ex-spec-box ex-output">
+                  <span class="ex-spec-tag">📤 YÊU CẦU ĐẦU RA BẮT BUỘC</span>
+                  <ul>
+                    <li><strong>Sản phẩm nộp:</strong> 01 tệp <code>.xlsx</code> tải từ <strong>ChatGPT</strong> giữ nguyên 3 Sheet đầu vào và bổ sung đủ 3 Sheet liên kết mới (tổng <strong>6 Sheet</strong> không dấu): <code>GIA_XUAT_KHO</code>, <code>SO_CHI_TIET</code>, <code>TONG_HOP_NXT</code>.</li>
+                    <li><strong>Công thức bắt buộc:</strong> <code>TONG_HOP_NXT</code> đủ 10 mã <code>VT01</code>–<code>VT10</code> dùng <code>SUMIF</code> cố định <code>$</code> và <code>Tồn cuối = Tồn đầu + Nhập - Xuất</code>; <code>GIA_XUAT_KHO</code> tính <code>Đơn giá BQ</code> phải bọc <code>IFERROR(..., 0)</code>.</li>
+                    <li><strong>Định dạng &amp; Kiểm chứng (Pass):</strong> Times New Roman 13, tiêu đề nền xanh nhạt, Filter, Freeze Panes, số <code>#,##0</code>. Mở trên Excel <strong>0 ô lỗi</strong>; khớp đúng <code>VT01</code> (Tồn cuối <code>142</code>, ĐGBQ <code>72.450</code>) và <code>VT10</code> (<code>0</code>, không báo <code>#DIV/0!</code>).</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="prompt-dataset-box">
+                <div class="dataset-info">
+                  <span class="dataset-icon" aria-hidden="true">📊</span>
+                  <div>
+                    <span class="dataset-name">Đầu vào BT02 · Dữ liệu Nhập – Xuất – Tồn (35 dòng / 3 Sheet)</span>
+                    <span class="dataset-desc">10 mã hàng tồn đầu, 15 phiếu nhập, 10 phiếu xuất (VT10 bằng 0).</span>
+                  </div>
+                </div>
+                <a href="../assets/data/mo-rong-chuong-4/data-mr-c4-bt02-du-lieu-nhap-xuat-kho-35-dong.xlsx" class="dataset-dl-btn" download aria-label="Tải tệp XLSX đầu vào cho MR-C4-BT02">
+                  <span>📥 Tải file đầu vào</span>
+                  <span class="dataset-format-tag">XLSX</span>
+                </a>
+              </div>
+
+              <button class="prompt-lock-trigger" type="button" aria-haspopup="dialog" aria-controls="lock-modal">
+                <span class="lock-shield-icon" aria-hidden="true">🔒</span>
+                <span class="lock-trigger-info"><strong>Mở gợi ý câu lệnh</strong><small>Dùng mã do giảng viên cung cấp.</small></span>
+              </button>
+              <div class="prompt-box-inner" hidden>
+                <div class="prompt-box-head">
+                  <span>Gợi ý câu lệnh (ChatGPT)</span>
+                  <div class="prompt-head-actions">
+                    <button class="relock-btn" type="button">Khóa lại</button><button class="copy-btn" type="button" data-copy="p-mr-c4-bt02">Sao chép</button>
+                  </div>
+                </div>
+                <p class="prompt-text" id="p-mr-c4-bt02">Đính kèm tệp Excel 3 sheet nguồn (TON_DAU_KY, NHAP_KHO, XUAT_KHO). Hãy giữ nguyên toàn bộ 35 dòng dữ liệu gốc và bổ sung 3 sheet liên kết: GIA_XUAT_KHO, SO_CHI_TIET và TONG_HOP_NXT cho đủ 10 mã hàng từ VT01 đến VT10. Yêu cầu bắt buộc: (1) Dùng công thức Excel thật (SUMIF cố định vùng bằng dấu $, Tồn cuối = Tồn đầu + Nhập - Xuất); (2) Đơn giá bình quân tại GIA_XUAT_KHO tính bằng (Giá trị tồn đầu + Giá trị nhập) / (SL tồn đầu + SL nhập) và bọc IFERROR(..., 0) để mã VT10 (chưa phát sinh) ra 0 thay vì #DIV/0!; (3) Định dạng Times New Roman cỡ 13, tiêu đề nền xanh nhạt in đậm, kẻ khung, bật Filter và Freeze Panes, số #,##0, tự căn độ rộng cột. Xuất link tải file .xlsx hoàn chỉnh.</p>
+                <p class="copy-status" role="status"></p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <p class="lesson-sources"><a href="../Giao_trinh/UNG-DUNG-AI-TRONG-VAN-PHONG-MO-RONG.pdf#page=37">Giáo trình Mở rộng PDF · Chương 4 (Trang 37–43)</a></p>
+        <nav class="lesson-links" aria-label="Chuyển bài">
+          <a class="topbar-back" href="mo-rong-chuong-3.html">← Chương 3 · Công thức Excel</a>
+          <a class="topbar-back" href="bai-tap-them.html">Bài tập thêm →</a>
+        </nav>
+      </div>
+    </section>
+
+    <dialog class="lock-modal" id="lock-modal" aria-labelledby="lock-modal-title">
+      <div class="lock-modal-card">
+        <button class="lock-modal-close" type="button" id="lock-modal-close" aria-label="Đóng">×</button>
+        <h2 class="lock-modal-title" id="lock-modal-title">Mở gợi ý câu lệnh</h2>
+        <p class="lock-modal-desc" id="lock-modal-desc">Nhập mã do giảng viên cung cấp.</p>
+        <form class="lock-modal-form" id="lock-modal-form">
+          <input class="lock-modal-input" id="lock-modal-input" type="password" aria-label="Mã mở gợi ý" aria-describedby="lock-modal-desc" autocomplete="off" maxlength="10">
+          <button class="lock-modal-submit" id="lock-modal-submit" type="submit">Mở gợi ý</button>
+        </form>
+        <p class="lock-modal-error" id="lock-modal-error" role="alert" hidden>Mã chưa đúng. Vui lòng thử lại.</p>
+      </div>
+    </dialog>
+  </main>
+
+  <nav class="slide-nav" aria-label="Điều hướng slide">
+    <button class="nav-btn" type="button" id="btn-prev" aria-label="Slide trước" disabled>←</button>
+    <div class="nav-center">
+      <div class="dot-track" id="dot-track" role="tablist" aria-label="Chọn slide"></div>
+      <span class="slide-counter"><span id="cur">1</span> / <span id="total">5</span></span>
+    </div>
+    <button class="nav-btn" type="button" id="btn-next" aria-label="Slide tiếp theo">→</button>
+  </nav>
+  <script src="../js/slide-deck.js" defer></script>
+  <script src="../js/lesson-ext-4.js" defer></script>
+</body>
+</html>
