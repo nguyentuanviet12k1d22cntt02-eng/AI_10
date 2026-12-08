@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mở rộng · Chương 5 · Thiết kế Slide trình chiếu với Gamma App — Lớp học AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Nunito:wght@700;800;900;1000&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/slide-deck.css">
+</head>
+<body data-course-lesson="ext-5" data-lesson-series="extended">
+  <header class="topbar">
+    <a class="topbar-logo" href="../index.html" aria-label="Về trang chủ Lớp học AI"><span class="logo-mark" aria-hidden="true"><span class="book-icon"></span></span>Lớp học AI</a>
+    <div class="topbar-center">Mở rộng · Chương 5 · Thiết kế Slide trình chiếu với Gamma App</div>
+    <a class="topbar-back" href="../index.html#mo-rong">← Mở rộng</a>
+  </header>
+
+  <main class="deck" id="deck" aria-label="Mở rộng Chương 5">
+    <!-- SLIDE 1: COVER -->
+    <section class="slide slide-cover" data-slide="1" aria-label="Thiết kế Slide trình chiếu với Gamma App">
+      <div class="slide-inner cover-inner">
+        <div class="cover-left">
+          <div class="cover-kicker">
+            <span class="pill pill-green">Mở rộng · Chương 5</span>
+            <span class="cover-kicker-label">Tổng hợp trọng tâm Bài 19 – Bài 21</span>
+          </div>
+          <h1 class="cover-title">Thiết kế Slide<br><em>với Gamma App</em></h1>
+          <p class="cover-desc">Gom gọn toàn bộ Chương 5 thành 1 quy trình thiết kế chuẩn: phân biệt đúng khi nào dùng <strong>Tạo từ mô tả</strong> vs <strong>Dán nội dung có sẵn</strong>, chốt Dàn ý trước khi tốn Credit và xuất PowerPoint/PDF sạch lỗi.</p>
+          <div class="cover-facts">
+            <div class="fact-chip chip-blue"><span>2</span> Chế độ tạo slide</div>
+            <div class="fact-chip chip-pink"><span>4</span> Nguyên tắc giữ gọn</div>
+            <div class="fact-chip chip-lavender"><span>2</span> Bài tập chuẩn</div>
+          </div>
+        </div>
+        <div class="toc-card">
+          <div class="toc-card-head">
+            <span class="toc-icon icon-blue" aria-hidden="true"><span class="book-icon"></span></span>
+            <div><strong>Nội dung trọng tâm</strong><p>5 slide</p></div>
+          </div>
+          <ul class="toc-list" role="list">
+            <li><button class="toc-link" type="button" data-go-to="2" data-content-art="brief"><span class="toc-num" aria-hidden="true">01</span>2 chế độ tạo &amp; 4 nguyên tắc vàng</button></li>
+            <li><button class="toc-link" type="button" data-go-to="3" data-content-art="report"><span class="toc-num" aria-hidden="true">02</span>Quy trình 4 bước &amp; chuẩn Slide đẹp</button></li>
+            <li><button class="toc-link" type="button" data-go-to="4" data-content-art="format"><span class="toc-num" aria-hidden="true">03</span>2 câu lệnh khung dùng ngay</button></li>
+            <li><button class="toc-link" type="button" data-go-to="5" data-content-art="practice"><span class="toc-num" aria-hidden="true">04</span>Thực hành 2 bài tập (Đủ đầu vào &amp; đầu ra)</button></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: 2 CHẾ ĐỘ & 4 NGUYÊN TẮC VÀNG -->
+    <section class="slide slide-concept" data-slide="2" aria-label="Phân biệt hai chế độ Gamma và bốn nguyên tắc thiết kế">
+      <div class="slide-inner">
+        <div class="slide-label label-blue">Phần 1 · Trọng tâm giảng dạy</div>
+        <h2 class="slide-title" id="slide-title-2">Chọn đúng chế độ tạo &amp; 4 nguyên tắc tránh slide “toàn chữ”</h2>
+        <p class="slide-desc">Truy cập <code>gamma.app</code> và đăng nhập Google. Thay vì học thuộc lòng 8 bước rời rạc ở Bài 20–21, bạn chỉ cần phân biệt đúng 2 cửa vào dưới đây.</p>
+
+        <div class="lesson-examples c4-tool-pair">
+          <article class="vs-card">
+            <div class="vs-card-head"><strong>✨ Cửa 1 · Tạo mới từ mô tả (Generate — Bài 20)</strong></div>
+            <ul class="vs-points">
+              <li><span><strong>Khi nào dùng:</strong> Mới có <em>ý tưởng, chủ đề hoặc phiếu brief ngắn</em>; cần Gamma tự nghĩ khung sườn bài thuyết trình.</span></li>
+              <li><span><strong>Điểm mấu chốt:</strong> Nhập mô tả → bắt buộc kiểm &amp; sửa ở bước <strong>Dàn ý (Outline)</strong> trước khi nhấn Tạo.</span></li>
+            </ul>
+          </article>
+          <article class="vs-card">
+            <div class="vs-card-head"><strong>📄 Cửa 2 · Dán văn bản / Nạp file (Paste / Import — Bài 21)</strong></div>
+            <ul class="vs-points">
+              <li><span><strong>Khi nào dùng:</strong> Đã có <em>báo cáo Word, PDF, số liệu thật</em>; muốn biến thành slide nhanh mà không sai số.</span></li>
+              <li><span><strong>Điểm mấu chốt:</strong> Chọn giữ nguyên số liệu (<strong>Preserve</strong>) hoặc cô đọng (<strong>Condense</strong>) trong mục Biên tập viên (Prompt Editor).</span></li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="feature-grid lesson-feature-grid">
+          <article class="feature-card fc-blue" data-content-art="context">
+            <h3>1. Chỉnh Dàn ý để tiết kiệm Credit</h3>
+            <p>Mỗi lần bấm Tạo sẽ trừ Credit miễn phí. Hãy chốt đúng số thẻ (<code>7–10 slide</code>) và tiêu đề từng thẻ ngay ở màn hình Dàn ý rồi mới xuất.</p>
+          </article>
+          <article class="feature-card fc-pink" data-content-art="task">
+            <h3>2. Một slide = Một thông điệp gọn</h3>
+            <p>Chọn mật độ chữ <strong>Ngắn gọn (Brief)</strong> hoặc <strong>Trung bình</strong>. Mỗi slide chỉ nên có 3–4 gạch đầu dòng hoặc bảng số, tuyệt đối tránh đoạn văn dài.</p>
+          </article>
+          <article class="feature-card fc-lavender" data-content-art="format">
+            <h3>3. Khóa Tiếng Việt &amp; Tỷ lệ 16:9</h3>
+            <p>Luôn kiểm tra 3 thông số trước khi bấm Tạo: <strong>Thuyết trình (Presentation)</strong>, khổ ngang <strong>16:9</strong> và ngôn ngữ <strong>Tiếng Việt</strong> để không bị nhảy tiếng Anh.</p>
+          </article>
+          <article class="feature-card fc-green" data-content-art="report">
+            <h3>4. Hậu kiểm khi xuất PPTX / PDF</h3>
+            <p>Khi xuất sang PowerPoint (<code>.pptx</code>) để gửi sếp, mở kiểm tra lại font tiếng Việt, tràn chữ ra khỏi khung và đối chiếu lại 100% con số gốc.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: TRỰC QUAN HÓA QUY TRÌNH GAMMA & SLIDE CHUẨN -->
+    <section class="slide slide-concept" data-slide="3" aria-label="Trực quan hóa quy trình Gamma và chuẩn slide đẹp">
+      <div class="slide-inner">
+        <div class="slide-label label-pink">Phần 2 · Giao diện &amp; Chuẩn Slide</div>
+        <h2 class="slide-title" id="slide-title-3">Nắm 6 vùng màn hình chính &amp; cách phân biệt Slide đạt chuẩn</h2>
+        <p class="slide-desc">Bấm chuyển giữa 2 thẻ bên dưới để xem sơ đồ thao tác Gamma và so sánh trực tiếp 1 slide lỗi nhồi chữ với 1 slide chuẩn công sở.</p>
+
+        <div class="c4-preview-wrap" data-c5-preview>
+          <div class="c4-switch-bar" role="tablist" aria-label="Chọn góc nhìn Chương 5">
+            <button type="button" class="c4-switch-btn active" data-c5-tab="workflow" role="tab" aria-selected="true">🧭 Sơ đồ 6 vùng Gamma &amp; 4 bước thao tác</button>
+            <button type="button" class="c4-switch-btn" data-c5-tab="quality" role="tab" aria-selected="false">🎯 So sánh Slide Lỗi vs Slide Chuẩn</button>
+          </div>
+
+          <!-- TAB 1: WORKFLOW & INTERFACE -->
+          <div data-c5-panel="workflow">
+            <div class="report-preview" aria-label="Mô phỏng giao diện và quy trình 4 bước Gamma App">
+              <div class="report-preview-bar">
+                <span>🟣 gamma.app · Bản đồ 6 vùng giao diện &amp; 4 bước tạo Slide</span>
+                <span class="report-preview-tag">GAMMA WORKFLOW</span>
+              </div>
+              <div class="report-preview-body">
+                <div class="kpi-strip">
+                  <div class="kpi-tile kpi-blue"><small>Bước 1 · Trang chủ</small><strong>Bấm “Tạo mới” (Create new)</strong></div>
+                  <div class="kpi-tile"><small>Bước 2 · Chọn cửa vào</small><strong>Generate hoặc Paste in text</strong></div>
+                  <div class="kpi-tile kpi-good"><small>Bước 3 · Khóa cấu hình</small><strong>16:9 · Tiếng Việt · Chữ gọn</strong></div>
+                  <div class="kpi-tile kpi-warn"><small>Bước 4 · Kiểm &amp; Xuất</small><strong>Sửa Dàn ý → Tạo → PPTX/PDF</strong></div>
+                </div>
+                <div class="report-split">
+                  <div class="report-panel">
+                    <h3>6 vùng cần biết trên trang chủ Gamma (Bài 19)</h3>
+                    <ul class="c5-mini-list">
+                      <li><strong>1–2. Tài khoản &amp; Nâng cấp:</strong> Quản lý hồ sơ Google/Email và gói dùng thử.</li>
+                      <li><strong>3. Nút “Tạo mới” (Create new):</strong> Điểm bắt đầu cho mọi bộ slide mới.</li>
+                      <li><strong>4. Số Credit còn lại:</strong> Theo dõi hạn mức trước khi bấm AI tạo slide.</li>
+                      <li><strong>5–6. Tệp gần đây &amp; Thùng rác:</strong> Mở lại nhanh bản nháp hoặc khôi phục file lỡ xóa.</li>
+                    </ul>
+                  </div>
+                  <div class="report-panel">
+                    <h3>Cài đặt tối ưu trước khi bấm “Tạo”</h3>
+                    <div class="alert-note note-ok"><strong>Dán văn bản dài (Bài 21):</strong> Ở mục <em>Biên tập viên (Prompt Editor)</em>, ưu tiên chọn <strong>Cô đọng (Condense)</strong> + <strong>Ngắn gọn</strong> để Gamma tự tách đoạn văn thành ý ngắn, giữ nguyên toàn bộ số liệu gốc.</div>
+                    <div class="alert-note"><strong>Cảnh báo Credit:</strong> Không sửa từng câu chữ sau khi tạo xong bằng AI quá nhiều lần (tốn Credit); hãy sửa thủ công trực tiếp trên thẻ như Word/PowerPoint.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 2: BAD VS GOOD SLIDE -->
+          <div data-c5-panel="quality" hidden>
+            <div class="lesson-examples">
+              <article class="vs-card c5-slide-bad">
+                <div class="vs-card-head"><strong>❌ Slide lỗi thường gặp (Bê nguyên văn bản)</strong></div>
+                <div class="c5-slide-canvas">
+                  <h5>Báo cáo Tổng kết Quý 3/2026 của Khối Đào tạo</h5>
+                  <p class="c5-wall-text">Trong Quý 3/2026 từ tháng 7 đến tháng 9 nhờ đẩy mạnh các chuyên đề thực hành trên dữ liệu thật, tổng doanh thu toàn khối đạt 1 tỷ 850 triệu đồng, hoàn thành 108% kế hoạch (1 tỷ 710 triệu đồng) và tăng 14% so với Quý 2. Trong đó mảng Đào tạo doanh nghiệp chiếm 52%, Khóa học đại trà chiếm 33% và Tư vấn AI chiếm 15%. Ngoài ra chúng ta khai giảng 14 lớp với 312 học viên và tỷ lệ hài lòng đạt 94%, tuy nhiên tỷ lệ làm bài tập buổi tối mới đạt 68% và thời gian phản hồi học viên mới còn mất 4 giờ...</p>
+                  <p class="c5-judge-bad">⚠️ Người xem đọc mỏi mắt, không thấy điểm nhấn, dễ bị tràn khung khi xuất PPTX.</p>
+                </div>
+              </article>
+
+              <article class="vs-card c5-slide-good">
+                <div class="vs-card-head"><strong>✅ Slide chuẩn Gamma (1 thông điệp · Thẻ số liệu)</strong></div>
+                <div class="c5-slide-canvas">
+                  <h5>Kết quả Kinh doanh Quý 3/2026 · Vượt 8% kế hoạch</h5>
+                  <div class="c5-mini-kpis">
+                    <div><small>Doanh thu Q3</small><strong>1,85 tỷ đ</strong></div>
+                    <div><small>Hoàn thành KH</small><strong>108% (+14% Q2)</strong></div>
+                    <div><small>Hài lòng</small><strong>94% · 312 HV</strong></div>
+                  </div>
+                  <ul class="c5-clean-bullets">
+                    <li><strong>Đào tạo doanh nghiệp:</strong> 52% doanh thu (mũi nhọn chính).</li>
+                    <li><strong>Khóa học đại trà:</strong> 33% doanh thu (14 lớp khai giảng).</li>
+                    <li><strong>Tư vấn triển khai AI:</strong> 15% doanh thu.</li>
+                  </ul>
+                  <p class="c5-judge-good">✓ Khớp 100% số liệu gốc, nhìn 3 giây hiểu ngay trọng tâm.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: 2 CÂU LỆNH KHUNG -->
+    <section class="slide slide-concept" data-slide="4" aria-label="Hai câu lệnh khung thiết kế Slide trên Gamma">
+      <div class="slide-inner">
+        <div class="slide-label label-lavender">Phần 3 · Câu lệnh khung dùng ngay</div>
+        <h2 class="slide-title" id="slide-title-4">Hai câu lệnh khung cho 2 chế độ Gamma (Bài 20 &amp; Bài 21)</h2>
+        <p class="slide-desc">Sao chép mẫu tương ứng với việc bạn chỉ mới có ý tưởng (<strong>Khung 1</strong>) hay đã có sẵn tài liệu Word/PDF (<strong>Khung 2</strong>).</p>
+        <div class="practice-prompts">
+          <article class="prompt-card">
+            <div class="prompt-box-inner">
+              <div class="prompt-box-head">
+                <span>Khung 1 · Tạo slide từ mô tả (Chế độ Generate — Bài 20)</span>
+                <div class="prompt-head-actions">
+                  <button class="copy-btn" type="button" data-copy="p-ext-c5-f1">Sao chép</button>
+                </div>
+              </div>
+              <p class="prompt-text" id="p-ext-c5-f1">Tạo bài thuyết trình gồm [8] slide bằng tiếng Việt cho đối tượng [người xem, vd: Ban Giám đốc / Khách hàng doanh nghiệp] về chủ đề: [tên chủ đề]. Bố cục bắt buộc: Slide 1 Bìa; Slide 2 Vấn đề thực tế; Slide 3 Giải pháp; Slide 4–6 Nội dung/Lộ trình chính; Slide 7 Kết quả kỳ vọng; Slide 8 Kêu gọi hành động. Yêu cầu: mỗi slide tối đa 3–4 gạch đầu dòng ngắn gọn (dưới 12 từ/ý), ưu tiên thẻ so sánh và sơ đồ bước. Thông tin nào chưa có số liệu thì để dạng [Điền ...], không tự bịa.</p>
+              <p class="copy-status" role="status"></p>
+            </div>
+          </article>
+
+          <article class="prompt-card">
+            <div class="prompt-box-inner">
+              <div class="prompt-box-head">
+                <span>Khung 2 · Hướng dẫn Biên tập viên khi dán tài liệu (Chế độ Paste — Bài 21)</span>
+                <div class="prompt-head-actions">
+                  <button class="copy-btn" type="button" data-copy="p-ext-c5-f2">Sao chép</button>
+                </div>
+              </div>
+              <p class="prompt-text" id="p-ext-c5-f2">Chuyển toàn bộ tài liệu đính kèm thành bài thuyết trình [7] slide bằng tiếng Việt, phong cách báo cáo điều hành công sở. Yêu cầu bắt buộc: (1) Giữ nguyên chính xác 100% toàn bộ số liệu, tỷ lệ phần trăm và tên mục từ tài liệu gốc, tuyệt đối không tự thêm số mới; (2) Cô đọng các đoạn văn dài thành gạch đầu dòng ngắn, làm nổi bật các chỉ số KPI thành thẻ số lớn và bảng so sánh; (3) Tách riêng slide Tồn tại và slide Mục tiêu tiếp theo rõ ràng.</p>
+              <p class="copy-status" role="status"></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: THỰC HÀNH 2 BÀI TẬP CHUYÊN NGHIỆP -->
+    <section class="slide slide-conclusion" data-slide="5" aria-label="Bài tập thực hành Chương 5">
+      <div class="slide-inner conclusion-inner">
+        <div class="slide-label label-green">Phần 4 · Thực hành tổng hợp</div>
+        <h2 class="slide-title" id="slide-title-5">Hai bài tập chuẩn đầu vào – rõ yêu cầu đầu ra</h2>
+        <p class="slide-desc">Mỗi bài cung cấp sẵn <strong>tệp Word đầu vào (.docx)</strong>, <strong>cấu trúc slide đầu ra bắt buộc</strong> và <strong>tiêu chí kiểm tra</strong> để thực hành trọn vẹn cả 2 chế độ của Gamma App.</p>
+
+        <div class="practice-box">
+          <div class="practice-box-head">
+            <h3>Bài tập thực hành cuối Chương 5</h3>
+            <button class="master-unlock-btn" id="btn-master-unlock" type="button" aria-haspopup="dialog" aria-controls="lock-modal">
+              <span class="lock-icon" aria-hidden="true">🔒</span>
+              <span class="unlock-btn-text">Mở khóa toàn bộ</span>
+            </button>
+          </div>
+
+          <div class="practice-prompts">
+            <!-- BÀI TẬP 1 -->
+            <article class="prompt-card" data-prompt-card aria-labelledby="mr-c5-bt01-title">
+              <div class="prompt-scenario">
+                <h4 id="mr-c5-bt01-title">
+                  <img src="../assets/images/avatar-boss.svg" alt="" class="prompt-top-logo" aria-hidden="true">
+                  MR-C5-BT01 · Thiết kế Bộ Slide Giới thiệu Khóa học từ Phiếu Brief (Chế độ Generate)
+                </h4>
+                <p><strong>Bối cảnh.</strong> Bạn cần chuẩn bị bộ slide giới thiệu khóa học <em>“Ứng dụng AI Thực chiến trong Công việc Văn phòng”</em> để trình bày trước khách hàng doanh nghiệp.</p>
+
+                <div class="ex-spec-box ex-input">
+                  <span class="ex-spec-tag">📥 ĐẦU VÀO CUNG CẤP</span>
+                  <ul>
+                    <li><strong>Tệp Word Brief:</strong> Chứa 5 khối dữ kiện thật (Tên khóa học, Thời lượng <code>6 buổi · 12 giờ</code>, Đối tượng không chuyên IT, 4 nỗi đau văn phòng, Lộ trình 4 chuyên đề, Đầu ra 3 sản phẩm và Hotline <code>093 11 44 858</code>).</li>
+                    <li><strong>Chỗ để trống có chủ đích:</strong> Lịch khai giảng &amp; Học phí ưu đãi để dạng <code>[Điền ...]</code>.</li>
+                  </ul>
+                </div>
+
+                <div class="ex-spec-box ex-output">
+                  <span class="ex-spec-tag">📤 YÊU CẦU ĐẦU RA BẮT BUỘC</span>
+                  <ul>
+                    <li><strong>Chế độ thực hiện:</strong> Gamma App → <strong>Tạo mới → Tạo (Generate) → Thuyết trình</strong>, tỷ lệ <code>16:9</code>, ngôn ngữ <code>Tiếng Việt</code>.</li>
+                    <li><strong>Đủ 8 Slide theo khung:</strong> (1) Bìa khóa học; (2) 4 vấn đề nhân sự văn phòng; (3) Giải pháp <code>6 buổi · 12 giờ</code>; (4–5) Lộ trình 4 chuyên đề; (6) 3 sản phẩm đầu ra; (7) Đối tượng &amp; phương pháp học; (8) Thông tin liên hệ + chỗ trống <code>[Điền ngày]</code>.</li>
+                    <li><strong>Kiểm chứng (Pass):</strong> Mỗi slide tối đa 3–4 ý ngắn gọn, không lẫn chữ tiếng Anh ở tiêu đề, không tự bịa ngày khai giảng/học phí, xuất được <strong>Link Gamma</strong> hoặc file <code>.pptx / .pdf</code> sạch khung.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="prompt-dataset-box">
+                <div class="dataset-info">
+                  <span class="dataset-icon" aria-hidden="true">📄</span>
+                  <div>
+                    <span class="dataset-name">Đầu vào BT01 · Phiếu Brief Khóa học AI Văn phòng</span>
+                    <span class="dataset-desc">Đủ 5 khối dữ kiện chuẩn + mốc liên hệ &amp; chỗ trống có nhãn.</span>
+                  </div>
+                </div>
+                <a href="../assets/data/mo-rong-chuong-5/data-mr-c5-bt01-brief-khoa-hoc-ai-van-phong.docx" class="dataset-dl-btn word" download aria-label="Tải tệp DOCX đầu vào cho MR-C5-BT01">
+                  <span>📥 Tải file đầu vào</span>
+                  <span class="dataset-format-tag">DOCX</span>
+                </a>
+              </div>
+
+              <button class="prompt-lock-trigger" type="button" aria-haspopup="dialog" aria-controls="lock-modal">
+                <span class="lock-shield-icon" aria-hidden="true">🔒</span>
+                <span class="lock-trigger-info"><strong>Mở gợi ý câu lệnh</strong><small>Dùng mã do giảng viên cung cấp.</small></span>
+              </button>
+              <div class="prompt-box-inner" hidden>
+                <div class="prompt-box-head">
+                  <span>Gợi ý câu lệnh (Gamma · Chế độ Generate)</span>
+                  <div class="prompt-head-actions">
+                    <button class="relock-btn" type="button">Khóa lại</button><button class="copy-btn" type="button" data-copy="p-mr-c5-bt01">Sao chép</button>
+                  </div>
+                </div>
+                <p class="prompt-text" id="p-mr-c5-bt01">Thiết kế bài thuyết trình gồm đúng 8 slide bằng tiếng Việt giới thiệu khóa học "Ứng dụng AI Thực chiến trong Công việc Văn phòng" (6 buổi · 12 giờ thực hành) của Trung tâm Tin học Sao Việt dành cho nhân sự Hành chính, Nhân sự, Kế toán, Kinh doanh không chuyên IT. Cấu trúc: Slide 1 Bìa; Slide 2 4 vấn đề thực tế tại văn phòng; Slide 3 Giải pháp &amp; thời lượng 6 buổi; Slide 4–5 Lộ trình 4 chuyên đề (Khởi tạo văn bản, NotebookLM, Excel &amp; Báo cáo HTML, Gamma Slide); Slide 6 Cam kết 3 sản phẩm đầu ra; Slide 7 Đối tượng &amp; phương pháp học thực chiến; Slide 8 Liên hệ Hotline 093 11 44 858, Website tinhocsaoviet.com và giữ nguyên mục [Điền ngày khai giảng], [Điền mức học phí], không tự bịa. Trình bày ngắn gọn, tối đa 3–4 ý mỗi slide.</p>
+                <p class="copy-status" role="status"></p>
+              </div>
+            </article>
+
+            <!-- BÀI TẬP 2 -->
+            <article class="prompt-card" data-prompt-card aria-labelledby="mr-c5-bt02-title">
+              <div class="prompt-scenario">
+                <h4 id="mr-c5-bt02-title">
+                  <img src="../assets/images/avatar-boss.svg" alt="" class="prompt-top-logo" aria-hidden="true">
+                  MR-C5-BT02 · Biến Báo cáo Tổng kết Word thành Slide Giao ban (Chế độ Paste in text)
+                </h4>
+                <p><strong>Bối cảnh.</strong> Sếp yêu cầu tóm tắt bản báo cáo tổng kết Quý 3/2026 dài nhiều đoạn văn trên Word thành bộ slide họp giao ban trong 5 phút, giữ chính xác 100% mọi số liệu kinh doanh.</p>
+
+                <div class="ex-spec-box ex-input">
+                  <span class="ex-spec-tag">📥 ĐẦU VÀO CUNG CẤP</span>
+                  <ul>
+                    <li><strong>Tệp Word Báo cáo Q3/2026:</strong> Văn bản hoàn chỉnh gồm 5 mục với số liệu thật: Doanh thu <code>1 tỷ 850 triệu</code> (<code>108%</code> KH <code>1,71 tỷ</code>, <code>+14%</code> vs Q2), Cơ cấu 3 mảng (<code>52% / 33% / 15%</code>), Vận hành (<code>14 lớp</code>, <code>312 HV</code>, <code>94%</code> hài lòng), 2 tồn tại (<code>68%</code> BTVN, <code>4 giờ</code> phản hồi) và 3 mục tiêu Q4 (<code>2,1 tỷ</code>, <code>&lt;30 phút</code>, <code>6 chuyên đề</code>).</li>
+                  </ul>
+                </div>
+
+                <div class="ex-spec-box ex-output">
+                  <span class="ex-spec-tag">📤 YÊU CẦU ĐẦU RA BẮT BUỘC</span>
+                  <ul>
+                    <li><strong>Chế độ thực hiện:</strong> Gamma App → <strong>Tạo mới → Dán vào văn bản (Paste in text)</strong> (hoặc Nhập tệp Word), bật <em>Cô đọng (Condense)</em>, tỷ lệ <code>16:9</code>, ngôn ngữ <code>Tiếng Việt</code>.</li>
+                    <li><strong>Đủ 7 Slide mạch lạc:</strong> (1) Bìa báo cáo Q3; (2) Thẻ KPI nổi bật (<code>1,85 tỷ</code>, <code>108%</code>, <code>+14%</code>, <code>94%</code>); (3) Cơ cấu 3 mảng doanh thu; (4) Kết quả vận hành (<code>14 lớp</code>, <code>312 HV</code>); (5) 2 tồn tại cần sửa ngay; (6) 3 trọng tâm Q4/2026; (7) Kiến nghị Ban Giám đốc.</li>
+                    <li><strong>Kiểm chứng (Pass):</strong> Xuất file <code>.pptx</code> hoặc <code>.pdf</code>; rà lại toàn bộ con số trên 7 slide phải khớp 100% file Word đầu vào (không bịa số mới) và không bị tràn chữ khỏi khung.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="prompt-dataset-box">
+                <div class="dataset-info">
+                  <span class="dataset-icon" aria-hidden="true">📄</span>
+                  <div>
+                    <span class="dataset-name">Đầu vào BT02 · Báo cáo Tổng kết Q3/2026 (Word)</span>
+                    <span class="dataset-desc">Bản văn xuôi 5 mục đầy đủ số liệu Q3 &amp; kế hoạch Q4 để nạp Gamma.</span>
+                  </div>
+                </div>
+                <a href="../assets/data/mo-rong-chuong-5/data-mr-c5-bt02-bao-cao-tong-ket-q3-chi-nhanh.docx" class="dataset-dl-btn word" download aria-label="Tải tệp DOCX đầu vào cho MR-C5-BT02">
+                  <span>📥 Tải file đầu vào</span>
+                  <span class="dataset-format-tag">DOCX</span>
+                </a>
+              </div>
+
+              <button class="prompt-lock-trigger" type="button" aria-haspopup="dialog" aria-controls="lock-modal">
+                <span class="lock-shield-icon" aria-hidden="true">🔒</span>
+                <span class="lock-trigger-info"><strong>Mở gợi ý câu lệnh</strong><small>Dùng mã do giảng viên cung cấp.</small></span>
+              </button>
+              <div class="prompt-box-inner" hidden>
+                <div class="prompt-box-head">
+                  <span>Gợi ý câu lệnh (Gamma · Ô nhắc biên tập viên ở chế độ Paste)</span>
+                  <div class="prompt-head-actions">
+                    <button class="relock-btn" type="button">Khóa lại</button><button class="copy-btn" type="button" data-copy="p-mr-c5-bt02">Sao chép</button>
+                  </div>
+                </div>
+                <p class="prompt-text" id="p-mr-c5-bt02">Chuyển nội dung báo cáo Word đã dán thành bài thuyết trình gồm đúng 7 slide bằng tiếng Việt cho buổi họp giao ban Ban Giám đốc: (1) Trang bìa Báo cáo Q3/2026; (2) Chỉ số điều hành nổi bật (1 tỷ 850 triệu, 108% KH, +14% vs Q2, 94% hài lòng); (3) Cơ cấu doanh thu 3 mảng (52% / 33% / 15%); (4) Kết quả đào tạo (14 lớp, 312 học viên); (5) Hai tồn tại cần khắc phục (68% BTVN, 4 giờ phản hồi); (6) Ba mục tiêu Q4/2026 (2 tỷ 100 triệu, &lt;30 phút phản hồi, 6 chuyên đề mở rộng); (7) Kiến nghị phê duyệt. Giữ nguyên chính xác 100% mọi số liệu gốc, không tự bịa số mới, trình bày mỗi ý dưới 12 từ bằng thẻ KPI và gạch đầu dòng gọn.</p>
+                <p class="copy-status" role="status"></p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <p class="lesson-sources"><a href="../Giao_trinh/UNG-DUNG-AI-TRONG-VAN-PHONG-MO-RONG.pdf#page=44">Giáo trình Mở rộng PDF · Chương 5 (Trang 44–51)</a></p>
+        <nav class="lesson-links" aria-label="Chuyển bài">
+          <a class="topbar-back" href="mo-rong-chuong-4.html">← Chương 4 · Báo cáo &amp; Excel</a>
+          <a class="topbar-back" href="bai-tap-them.html">Bài tập thêm →</a>
+        </nav>
+      </div>
+    </section>
+
+    <dialog class="lock-modal" id="lock-modal" aria-labelledby="lock-modal-title">
+      <div class="lock-modal-card">
+        <button class="lock-modal-close" type="button" id="lock-modal-close" aria-label="Đóng">×</button>
+        <h2 class="lock-modal-title" id="lock-modal-title">Mở gợi ý câu lệnh</h2>
+        <p class="lock-modal-desc" id="lock-modal-desc">Nhập mã do giảng viên cung cấp.</p>
+        <form class="lock-modal-form" id="lock-modal-form">
+          <input class="lock-modal-input" id="lock-modal-input" type="password" aria-label="Mã mở gợi ý" aria-describedby="lock-modal-desc" autocomplete="off" maxlength="10">
+          <button class="lock-modal-submit" id="lock-modal-submit" type="submit">Mở gợi ý</button>
+        </form>
+        <p class="lock-modal-error" id="lock-modal-error" role="alert" hidden>Mã chưa đúng. Vui lòng thử lại.</p>
+      </div>
+    </dialog>
+  </main>
+
+  <nav class="slide-nav" aria-label="Điều hướng slide">
+    <button class="nav-btn" type="button" id="btn-prev" aria-label="Slide trước" disabled>←</button>
+    <div class="nav-center">
+      <div class="dot-track" id="dot-track" role="tablist" aria-label="Chọn slide"></div>
+      <span class="slide-counter"><span id="cur">1</span> / <span id="total">5</span></span>
+    </div>
+    <button class="nav-btn" type="button" id="btn-next" aria-label="Slide tiếp theo">→</button>
+  </nav>
+  <script src="../js/slide-deck.js" defer></script>
+  <script src="../js/lesson-ext-5.js" defer></script>
+</body>
+</html>
